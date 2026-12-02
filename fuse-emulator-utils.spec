@@ -3,7 +3,7 @@
 Summary:	A few tools to deal with ZX Spectrum emulator files
 Name:		fuse-emulator-utils
 Version:	1.1.1
-Release:	2
+Release:	3
 Group:		Emulators
 License:	GPLv2+
 URL:		https://fuse-emulator.sourceforge.net/
